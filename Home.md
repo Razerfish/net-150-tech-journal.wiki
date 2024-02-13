@@ -1,6 +1,6 @@
 # Fiona's Tech Journal
 ## Course Journal
-* [[NET-150-03]]
+* [NET-150-03](wiki/NET-150-03)
 
 ***
 
